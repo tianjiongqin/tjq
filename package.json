@@ -1,0 +1,12 @@
+{
+  "name": "draft-pro-arena-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-time Ban/Pick rooms for Draft Pro Arena",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
